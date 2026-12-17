@@ -47,6 +47,8 @@
   <img src="https://img.shields.io/badge/Gson-4285F4?style=flat" alt="Gson"/>&nbsp;
   <br>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter"/>&nbsp;
+  <img src="https://img.shields.io/badge/Riverpod-0553B1?style=flat" alt="Riverpod"/>&nbsp;
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite"/>&nbsp;
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=black" alt="Android"/>&nbsp;
   <img src="https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white" alt="Leaflet"/>&nbsp;
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat&logo=openstreetmap&logoColor=black" alt="OpenStreetMap"/>&nbsp;
@@ -78,6 +80,7 @@
   <a href="https://github.com/mighty-Jun/DS_SAV"><img src="https://img.shields.io/badge/DS__SAV-4B5563?style=flat&logo=github&logoColor=white" alt="DS_SAV"/></a>&nbsp;
   <br>
   <a href="https://github.com/mighty-Jun/MineplanetPlus"><img src="https://img.shields.io/badge/MineplanetPlus-4E9A3F?style=flat&logo=github&logoColor=white" alt="MineplanetPlus"/></a>&nbsp;
+  <a href="https://github.com/mighty-Jun/knut_mobile-demo"><img src="https://img.shields.io/badge/KNUT%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%EB%8D%B0%EB%AA%A8-02569B?style=flat&logo=github&logoColor=white" alt="KNUT 모바일 데모"/></a>&nbsp;
   <a href="https://github.com/mighty-Jun/QuiteFishing"><img src="https://img.shields.io/badge/QuiteFishing-1F7A8C?style=flat&logo=github&logoColor=white" alt="QuiteFishing"/></a>&nbsp;
 </p>
 
