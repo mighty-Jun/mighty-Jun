@@ -80,6 +80,7 @@
   <a href="https://github.com/mighty-Jun/DS_SAV"><img src="https://img.shields.io/badge/DS__SAV-4B5563?style=flat&logo=github&logoColor=white" alt="DS_SAV"/></a>&nbsp;
   <br>
   <a href="https://github.com/mighty-Jun/MineplanetPlus"><img src="https://img.shields.io/badge/MineplanetPlus-4E9A3F?style=flat&logo=github&logoColor=white" alt="MineplanetPlus"/></a>&nbsp;
+  <a href="https://github.com/mighty-Jun/AIAD_weather"><img src="https://img.shields.io/badge/%EC%9C%84%EC%84%B1%20%EC%98%81%EC%83%81%20%EC%98%88%EC%B8%A1-5B4B8A?style=flat&logo=github&logoColor=white" alt="위성 영상 예측"/></a>&nbsp;
   <a href="https://github.com/mighty-Jun/knut_mobile-demo"><img src="https://img.shields.io/badge/KNUT%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%EB%8D%B0%EB%AA%A8-02569B?style=flat&logo=github&logoColor=white" alt="KNUT 모바일 데모"/></a>&nbsp;
   <a href="https://github.com/mighty-Jun/QuiteFishing"><img src="https://img.shields.io/badge/QuiteFishing-1F7A8C?style=flat&logo=github&logoColor=white" alt="QuiteFishing"/></a>&nbsp;
 </p>
